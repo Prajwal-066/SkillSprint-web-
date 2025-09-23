@@ -5,7 +5,6 @@
             padding: 0;
             box-sizing: border-box;
              font-family: "Zalando Sans Expanded", sans-serif;
-             background: rgb(112, 109, 84);
         }
 
         body {
@@ -13,6 +12,52 @@
             line-height: 1.6;
             color: #fff;
             overflow-x: hidden;
+            background: linear-gradient(135deg, 
+                #8B4513 0%,          /* Saddle Brown */
+                #A0522D 15%,         /* Sienna */
+                #654321 30%,         /* Dark Brown */
+                #8B6914 45%,         /* Dark Goldenrod */
+                #5D4E37 60%,         /* Coffee Brown */
+                #704214 75%,         /* Coffee Bean */
+                #3C2415 90%,         /* Dark Coffee */
+                #2F1B14 100%         /* Espresso */
+            );
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        /* Override background for specific elements that need transparency */
+        .hero-content,
+        .story,
+        .features-container,
+        .menu,
+        .menu-content,
+        .location,
+        .loc-item,
+        main,
+        section {
+            background: transparent !important;
+        }
+
+        /* Add subtle backdrop for better readability */
+        .story,
+        .menu,
+        .location {
+            background: rgba(0, 0, 0, 0.1) !important;
+            backdrop-filter: blur(5px);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem auto;
+            max-width: 1200px;
+        }
+
+        .features-container {
+            background: rgba(0, 0, 0, 0.05) !important;
+            backdrop-filter: blur(3px);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem auto;
+            max-width: 1200px;
         }
 
         /* Header Styles */
@@ -20,10 +65,11 @@
             position: relative;
             top: 0;
             width: 100%;
-            background: rgb(112, 109, 84);
+            background: rgba(61, 36, 21, 0.85);
             backdrop-filter: blur(10px);
             z-index: 1000;
             padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
         }
 
         nav {
@@ -393,6 +439,43 @@
             margin-top: 0.5rem;
         }
 
+        .location h1{
+            font-size: 2.5rem;
+            color: #fff;
+            margin-bottom: 2rem;
+            font-weight: 700;
+            line-height: 1.2;
+             text-align: center;
+        }
+
+        .location h4{
+           font-size: 1.2rem;
+            color: #e2e8f0;
+            line-height: 1.8;
+            font-weight: 400;
+            max-width: 800px;
+            margin: 0 auto; 
+        }
+
+
+        footer {
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 60px;
+}
+
+    footer .questions {
+    padding: 34px 0;
+}
+
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+
         .social-links a:hover {
             background: rgba(100, 181, 246, 0.8);
             transform: translateY(-3px);
@@ -520,3 +603,167 @@
                 margin-top: 2rem;
             }
         }
+
+/* Footer Styles */
+footer {
+    background: #3a2f26;
+    color: #f5f5f5;
+    margin-top: 4rem;
+    padding: 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem 2rem;
+}
+
+.footer-section h3 {
+    color: #d4a574;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    background: transparent;
+}
+
+.footer-section {
+    background: transparent;
+}
+
+.footer-section * {
+    background: transparent;
+}
+
+.address p,
+.contact-info p,
+.hours p {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+    color: #e5e5e5;
+}
+
+.address p:first-child,
+.contact-info p strong,
+.hours p strong {
+    color: #d4a574;
+    font-weight: 600;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-links a {
+    color: #e5e5e5;
+    text-decoration: none;
+    padding: 0.3rem 0;
+    transition: color 0.3s ease;
+    border-bottom: 1px solid transparent;
+}
+
+.footer-links a:hover {
+    color: #d4a574;
+    border-bottom-color: #d4a574;
+}
+
+.social-media {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.social-media a {
+    color: #e5e5e5;
+    text-decoration: none;
+    padding: 0.3rem 0;
+    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.social-media a:hover {
+    color: #d4a574;
+}
+
+.newsletter p {
+    margin-bottom: 0.5rem;
+    color: #e5e5e5;
+}
+
+.newsletter p:first-child {
+    color: #d4a574;
+    font-weight: 600;
+}
+
+.footer-bottom {
+    background: #2a1f18;
+    border-top: 1px solid #4a3d34;
+    padding: 1.5rem 0;
+}
+
+.footer-bottom * {
+    background: transparent;
+}
+
+.footer-bottom-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    background: transparent;
+}
+
+.footer-bottom p {
+    color: #b8b8b8;
+    font-size: 0.9rem;
+}
+
+.footer-legal {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.footer-legal a {
+    color: #b8b8b8;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-legal a:hover {
+    color: #d4a574;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem 1rem;
+    }
+    
+    .footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .footer-legal {
+        justify-content: center;
+    }
+    
+    .social-media {
+        align-items: flex-start;
+    }
+}
